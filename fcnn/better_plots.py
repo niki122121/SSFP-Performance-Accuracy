@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # Set this to the directory that contains metrics.csv.
-METRICS_DIR = Path("./ssfp_train_data")
+METRICS_DIR = Path("./experiment_d16_5epochs")
 
 
 def main():

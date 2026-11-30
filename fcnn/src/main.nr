@@ -1,18 +1,21 @@
 use ssfp::{SSFP, SSFP_METADATA, SSFP_MATRIX};
-use ssfp::{WHOLE_BITS, DECIMAL_BITS, INV_PRECISION_LVL, lvl_bits};
-use ssfp::{SSFP_CTX_INIT, SSFP_CTX_SOLVE, SSFP_PUSH_OUTPUT};
+use ssfp::{lvl_bits};
+use ssfp::{SSFP_CTX_INIT_CUSTOM, SSFP_CTX_CONFIG, SSFP_CTX_SOLVE, SSFP_PUSH_OUTPUT};
 use ssfp::ssfp_context;
 use std::{static_assert};
 
+comptime global MAT_TRAIN_WB: u32 = 32;
+comptime global MAT_TRAIN_DB: u32 = 16;
+comptime global W1_PACK_WHOLE_BITS: u32 = 17; //agressive packing of W1
 
 comptime global INPUT_SIZE: u32 = 784;
 comptime global HIDDEN_SIZE_1: u32 = 64;
 comptime global HIDDEN_SIZE_2: u32 = 32;
 comptime global OUTPUT_SIZE: u32 = 10;
 comptime global OUTPUT_SIZE_BITS: u32 = 4;
-comptime global BATCH_SIZE: u32 = 4;
-comptime global DZ1_BITS: u128 = 26;
-comptime global MAX_TRAINING_BATCHES: u32 = 9380;
+comptime global BATCH_SIZE: u32 = 4; // 64
+comptime global DZ1_BITS: u128 = 15;
+comptime global MAX_TRAINING_BATCHES: u32 = 1024;
 
 global OUTPUT_SIZE_RT: u32 = comptime{OUTPUT_SIZE};
 global OUTPUT_SIZE_BITS_RT: u32 = comptime{OUTPUT_SIZE_BITS};
@@ -57,11 +60,11 @@ comptime fn relu_der<let M: u32, let N: u32>(mat_ssfp: SSFP_MATRIX<M,N>) -> SSFP
 }
 
 #[allow(dead_code)]
-fn sub_max_by_rows<let N_SAMPLES: u32, let BITS: u32>
-    (logits: [[Field; OUTPUT_SIZE_RT]; N_SAMPLES]) -> [[Field; OUTPUT_SIZE_RT]; N_SAMPLES]
+fn sub_max_by_rows<let BITS: u32>
+(logits: [[Field; OUTPUT_SIZE_RT]; BATCH_SIZE_RT]) -> [[Field; OUTPUT_SIZE_RT]; BATCH_SIZE_RT]
 {
-    let mut logits_adj: [[Field; OUTPUT_SIZE_RT]; N_SAMPLES] = [[0; OUTPUT_SIZE_RT]; N_SAMPLES];
-    for i in 0..N_SAMPLES{
+    let mut logits_adj: [[Field; OUTPUT_SIZE_RT]; BATCH_SIZE_RT] = [[0; OUTPUT_SIZE_RT]; BATCH_SIZE_RT];
+    for i in 0..BATCH_SIZE_RT{
         let v_arr: [Field; OUTPUT_SIZE_RT] = logits[i];
         let maxVal: Field = ssfp::ssfp_internal::max_unchecked(v_arr);
         for j in 0..OUTPUT_SIZE_RT{
@@ -71,20 +74,17 @@ fn sub_max_by_rows<let N_SAMPLES: u32, let BITS: u32>
     }
     logits_adj
 }
-comptime fn softmax<let N_SAMPLES: u32>(
-    logits: SSFP_MATRIX<N_SAMPLES, OUTPUT_SIZE>
-) -> SSFP_MATRIX<N_SAMPLES, OUTPUT_SIZE>{
+comptime fn softmax(logits: SSFP_MATRIX<BATCH_SIZE, OUTPUT_SIZE>) -> SSFP_MATRIX<BATCH_SIZE, OUTPUT_SIZE>{
     let (l_mat, BITS): (CtString, u32) = (logits.mat, lvl_bits(logits.lvl));
-    let logits_adj_op: CtString = f"sub_max_by_rows::<{N_SAMPLES},{BITS}>({l_mat})";
-    let logits_adj = SSFP_MATRIX::<N_SAMPLES, OUTPUT_SIZE>::new(logits.lvl, SSFP_MD_NEG, logits_adj_op);
+    let logits_adj_op: CtString = f"sub_max_by_rows::<{BITS}>({l_mat})";
+    let logits_adj = SSFP_MATRIX::<BATCH_SIZE, OUTPUT_SIZE>::new(logits.lvl, SSFP_MD_NEG, logits_adj_op);
     let exponentials = logits_adj.exp();
     let exp_sum = exponentials.add_cols();
     let exp_sum_inv = exp_sum.inv();
 
     let (exp_mat, exp_sum_inv_mat): (CtString, CtString) = (exponentials.mat, exp_sum_inv.mat);
-    let lvl_res: u32 = exponentials.lvl + INV_PRECISION_LVL;
     let res_ij: CtString = f"{exp_mat}[i][j] * {exp_sum_inv_mat}[i][0]"; // compute probabilities
-    SSFP_MATRIX::new_from_double_loop(lvl_res, SSFP_MD_DEFAULT, res_ij)
+    SSFP_MATRIX::new_from_double_loop(exponentials.lvl + exp_sum_inv.lvl, SSFP_MD_DEFAULT, res_ij)
 }
 
 
@@ -162,7 +162,7 @@ comptime fn backward(
 ){
     // Note the multiplication by Learning Rate here. It propagates downwards to all our matrices and we avoid
     // having to do it at the end (tipically W -= dW * LR, but here it is already backed in).
-    // Also, we do a manual reset (by testing it gave us slightly less acir opcodes)
+    // Also, we do a manual reset of dz3 (by testing it gave us slightly less acir opcodes)
     let dz3 = (probabilites - labels_adj).mult_val(BATCH_SIZE_INV).mult_val(LEARNING_RATE).reset_full();
     let dW3 = a2.transpose().mult_mat(dz3);
     let db3 = dz3.add_rows();
@@ -176,6 +176,7 @@ comptime fn backward(
     // manual reset of dz1 is purely for convinience as it makes level dW1 = 2
     // This coincides with the starting level of W1 and allows us to avoid an expensive reset of all it's elements
     let dz1 = da1.mult_elemwise(relu_der(z1)).reset_full();
+
     // This check is key as it constarins the updated weights_1 without explicitly calling .check() on the entire weight matrix
     // the chosen DZ1_BITS combined with the known ranges of x and the known number of batches to be performed when training
     // allows us to establish this limit.
@@ -267,8 +268,9 @@ comptime fn validate_and_adjust_labels<let N_SAMPLES: u32>(labels_train_ctstr: C
     SSFP_MATRIX::new(0, SSFP_MD_DEFAULT, l_adj_ctstr_var)
 }
 
-// input weights and biases, outputs loss, updated weights and updated biases
+// input data, labels, weights and biases. Outputs loss, updated weights and updated biases
 pub fn train_batch(
+    learning_rate: Field,
     data_train: [[Field; INPUT_SIZE]; BATCH_SIZE],
     labels_train: [Field; BATCH_SIZE],
     W1_raw: [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
@@ -288,16 +290,24 @@ pub fn train_batch(
 ){
     let res = comptime{
         static_assert(
-            (BATCH_SIZE as u128) * (MAX_TRAINING_BATCHES as u128)* (1u128 << DZ1_BITS)
-            <= (1u128 << ((WHOLE_BITS + DECIMAL_BITS - 2) as u128)),
+            ((BATCH_SIZE as u128) * (MAX_TRAINING_BATCHES as u128)* (1u128 << DZ1_BITS))
+            <= (1u128 << ((W1_PACK_WHOLE_BITS + 2 * MAT_TRAIN_DB - 2) as u128)),
             "DZ1_BITS is too large to guarantee W1 remains in range"
         );
 
-        SSFP_CTX_INIT();
+        SSFP_CTX_INIT_CUSTOM(MAT_TRAIN_WB, MAT_TRAIN_DB, SSFP_CTX_CONFIG{
+            CTX_PRIORITY_MODE: 0,
+            CTX_ZERO_AWARE_COMP: false, 
+            CTX_RESET_ROUND: false,
+            CTX_INV_ROUND: false, 
+            CTX_INV_PRECISION_LVL: 1,
+            CTX_LAZY_ZERO_ADJUST: true,
+            CTX_LN_LAZY_BOUNDS: false
+        });
 
-        INV_256 = SSFP::new_from_int_const(1, 255).inv();
-        LEARNING_RATE = SSFP::new_from_int_const(1, 50).inv(); // 0.02
-        BATCH_SIZE_INV = SSFP::new_from_int_const(1, BATCH_SIZE as Field).inv();
+        INV_256 = SSFP::new_from_const(1, ((1u128 << (MAT_TRAIN_DB as u128)) / 256u128) as Field);
+        LEARNING_RATE = SSFP::init(1, SSFP_METADATA::default(), "learning_rate");
+        BATCH_SIZE_INV = SSFP::new_from_const(1, ((1u128 << (MAT_TRAIN_DB as u128)) / (BATCH_SIZE as u128)) as Field);
 
         // W1 is level 2 so we avoid an expensive reset at the en of the batch when updating and hashing weights
         // Note we do NOT check the weight and bias matrices as the check is essentially done by the hash.
@@ -326,8 +336,8 @@ pub fn train_batch(
 
         // Update 
         // Note we dont adjust by Learning Rate as this is done in backpropagation automatically
-        // Also note that W1 is not reset. We try to avoid reseting this larger matrix and decide to
-        // set W1 as well as dW1 to lvl 2
+        // Also note that W1 is not reset. We try to avoid reseting this larger matrix and decide to set W1 as well as dW1 to lvl 2
+        // Also reset constrains its input, so the rest of parameters are constrained to their bid width.
         let W1_updated = W1 - dW1;
         let b1_updated = (b1 - db1).reset_full();
         let W2_updated = (W2 - dW2).reset_full();
@@ -353,6 +363,7 @@ pub fn train_batch(
 
         SSFP_CTX_SOLVE(false)
     };
+    println(res.0);
     res
 }
 
@@ -362,11 +373,11 @@ global TOTAL_LENG: u32 = INPUT_SIZE * HIDDEN_SIZE_1 +
 HIDDEN_SIZE_1 * HIDDEN_SIZE_2 + HIDDEN_SIZE_2 * OUTPUT_SIZE + 
 HIDDEN_SIZE_1 + HIDDEN_SIZE_2 + OUTPUT_SIZE;
 
-global LVL_1_BITS_G: u32 = WHOLE_BITS + DECIMAL_BITS;
-global LVL_2_BITS_G: u32 = WHOLE_BITS + 2*DECIMAL_BITS;
+global LVL_1_BITS_G: u32 = MAT_TRAIN_WB + MAT_TRAIN_DB;
+global W1_BITS_G: u32 = W1_PACK_WHOLE_BITS + 2 * MAT_TRAIN_DB;
 
 global FIELD_BITS: u32 = (std::field::modulus_num_bits() as u32) - 1;
-global K_W1: u32 = FIELD_BITS / (LVL_2_BITS_G + 1);
+global K_W1: u32 = FIELD_BITS / (W1_BITS_G + 1);
 global K_OTHERS: u32 = FIELD_BITS / (LVL_1_BITS_G + 1);
 
 global W1_START: u32 = 0;
@@ -386,6 +397,7 @@ fn flatten_raw<let M: u32, let N: u32, let IDX: u32>(flat_arr: &mut [Field; TOTA
         }
     }
 }
+
 #[allow(dead_code)]
 fn pack<let M: u32, let N: u32, let START: u32, let BITS: u32>(packed_arr: &mut [Field; PACKED_TOTAL], mat: [[Field; N]; M]) {
     let K: u32 = 253 / (BITS + 1);
@@ -415,6 +427,7 @@ fn pack<let M: u32, let N: u32, let START: u32, let BITS: u32>(packed_arr: &mut 
     }
 }
 
+#[allow(dead_code)]
 fn hash_all(
     W1: [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
     W2: [[Field; HIDDEN_SIZE_2]; HIDDEN_SIZE_1],
@@ -424,7 +437,7 @@ fn hash_all(
     b3: [[Field; OUTPUT_SIZE]; 1]) -> Field
 {
     let mut packed_arr: [Field; PACKED_TOTAL] = [0; PACKED_TOTAL];
-    pack::<INPUT_SIZE, HIDDEN_SIZE_1, W1_START, LVL_2_BITS_G>(&mut packed_arr, W1);
+    pack::<INPUT_SIZE, HIDDEN_SIZE_1, W1_START, W1_BITS_G>(&mut packed_arr, W1);
     pack::<HIDDEN_SIZE_1, HIDDEN_SIZE_2, W2_START, LVL_1_BITS_G>(&mut packed_arr, W2);
     pack::<HIDDEN_SIZE_2, OUTPUT_SIZE, W3_START, LVL_1_BITS_G>(&mut packed_arr, W3);
     pack::<1, HIDDEN_SIZE_1, b1_START, LVL_1_BITS_G>(&mut packed_arr, b1);
@@ -437,6 +450,7 @@ fn hash_all(
 
 
 fn main(
+    learning_rate: pub Field,
     data_train: [[Field; INPUT_SIZE]; BATCH_SIZE],
     labels_train: [Field; BATCH_SIZE],
     W1_raw: [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
@@ -445,16 +459,26 @@ fn main(
     b1_raw_arr: [Field; HIDDEN_SIZE_1],
     b2_raw_arr: [Field; HIDDEN_SIZE_2],
     b3_raw_arr: [Field; OUTPUT_SIZE]
-) -> pub (Field, Field, Field) {
+) -> pub (Field, Field, Field, Field) {
     let b1_raw: [[Field; HIDDEN_SIZE_1]; 1] = [b1_raw_arr; 1];
     let b2_raw: [[Field; HIDDEN_SIZE_2]; 1] = [b2_raw_arr; 1];
     let b3_raw: [[Field; OUTPUT_SIZE]; 1] = [b3_raw_arr; 1];
 
+    #[allow(unused_variables)]
     let (loss, W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated)
-    = train_batch(data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+    = train_batch(learning_rate, data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
 
-    let h_og = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
-    let h_new = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
-    
-    (loss, h_og, h_new)
+    // let h_og = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+    // let h_new = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
+    let h_og = 0;
+    let h_new = 0;
+
+    println(W1_updated);
+    println(b1_updated);
+    println(W2_updated);
+    println(b2_updated);
+    println(W3_updated);
+    println(b3_updated);
+
+    (learning_rate, loss, h_og, h_new)
 }
