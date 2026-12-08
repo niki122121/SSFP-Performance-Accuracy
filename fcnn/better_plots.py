@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # Set this to the directory that contains metrics.csv.
-METRICS_DIR = Path("./experiment_d16_5epochs")
+METRICS_DIR = Path("./experiment_d16_3epochs_v2")
 
 
 def main():
@@ -61,8 +61,8 @@ def main():
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(10, 6), layout="constrained")
-    ax.plot(steps, numpy_post, label="Train loss (post-update)", linewidth=1.3)
-    ax.plot(steps, val_loss, label="Test loss (post-update)", linewidth=1.3)
+    ax.plot(steps, numpy_post, label="Train loss (post-update)", linewidth=1.5)
+    ax.plot(steps, val_loss, label="Test loss (post-update)", linewidth=1.5)
     ax.set(title="NumPy training vs test loss", xlabel="Training step", ylabel="Cross-entropy loss")
     ax.grid(alpha=0.25)
     ax.legend(fontsize=9)
@@ -71,8 +71,8 @@ def main():
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(10, 6), layout="constrained")
-    ax.plot(steps, train_acc, label="Train accuracy", color="tab:blue")
-    ax.plot(steps, test_acc, label="Test accuracy", color="tab:orange")
+    ax.plot(steps, train_acc, label="Train accuracy", color="tab:blue", linewidth=1.5)
+    ax.plot(steps, test_acc, label="Test accuracy", color="tab:orange", linewidth=1.5)
     ax.set(xlabel="Training step", ylabel="Accuracy",
            title="NumPy inference on SSFP-trained FCNN", ylim=(0, 1))
     ax.legend()
