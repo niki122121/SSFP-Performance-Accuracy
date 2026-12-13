@@ -42,7 +42,7 @@ def context(workload, n, d, rounding):
         }}
 
         SSFP_PUSH_OUTPUTS([acc]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     }};
 
     let levels_{tag}: [u32] = comptime {{ ssfp::SSFP_GET_OUT_LVLS_FORCE() }};

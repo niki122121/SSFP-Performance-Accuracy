@@ -279,7 +279,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_0: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -512,7 +512,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_1: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -745,7 +745,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_2: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -978,7 +978,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_3: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -1211,7 +1211,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_4: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -1444,7 +1444,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_5: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -1677,7 +1677,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_6: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -1910,7 +1910,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_7: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -2143,7 +2143,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_8: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -2376,7 +2376,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_9: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -2609,7 +2609,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_10: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -2842,7 +2842,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_11: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -3075,7 +3075,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_12: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -3308,7 +3308,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_13: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -3541,7 +3541,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_14: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -3774,7 +3774,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_15: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -4007,7 +4007,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_16: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -4240,7 +4240,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_17: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -4473,7 +4473,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_18: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -4706,7 +4706,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_19: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -4939,7 +4939,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_20: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -5172,7 +5172,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_21: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -5405,7 +5405,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_22: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -5638,7 +5638,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_23: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -5871,7 +5871,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_24: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -6104,7 +6104,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_25: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -6337,7 +6337,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_26: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -6570,7 +6570,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_27: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -6803,7 +6803,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_28: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -7036,7 +7036,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_29: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -7269,7 +7269,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_30: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -7502,7 +7502,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_31: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -7735,7 +7735,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_32: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -7968,7 +7968,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_33: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -8201,7 +8201,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_34: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -8434,7 +8434,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_35: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -8667,7 +8667,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_36: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -8900,7 +8900,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_37: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -9133,7 +9133,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_38: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -9366,7 +9366,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_39: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -9599,7 +9599,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_40: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -9832,7 +9832,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_41: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -10065,7 +10065,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_42: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -10298,7 +10298,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_43: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -10531,7 +10531,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_44: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -10764,7 +10764,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_45: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -10997,7 +10997,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_46: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -11230,7 +11230,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_47: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -11463,7 +11463,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_48: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -11696,7 +11696,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_49: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -11929,7 +11929,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_50: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -12162,7 +12162,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_51: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -12395,7 +12395,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_52: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -12628,7 +12628,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_53: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -12861,7 +12861,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_54: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -13094,7 +13094,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_55: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -13327,7 +13327,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_56: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -13560,7 +13560,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_57: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -13793,7 +13793,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_58: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -14026,7 +14026,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_59: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -14259,7 +14259,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_60: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -14492,7 +14492,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_61: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -14725,7 +14725,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_62: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -14958,7 +14958,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_63: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -15191,7 +15191,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_64: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -15424,7 +15424,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_65: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -15657,7 +15657,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_66: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -15890,7 +15890,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_67: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -16123,7 +16123,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_68: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -16356,7 +16356,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_69: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -16589,7 +16589,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_70: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -16822,7 +16822,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_71: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -17055,7 +17055,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_72: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -17288,7 +17288,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_73: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -17521,7 +17521,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_74: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -17754,7 +17754,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_75: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -17987,7 +17987,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_76: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -18220,7 +18220,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_77: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -18453,7 +18453,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_78: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -18686,7 +18686,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_79: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -18919,7 +18919,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_80: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -19152,7 +19152,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_81: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -19385,7 +19385,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_82: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -19618,7 +19618,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_83: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -19851,7 +19851,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_84: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -20084,7 +20084,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_85: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -20317,7 +20317,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_86: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -20550,7 +20550,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_87: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -20783,7 +20783,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_88: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -21016,7 +21016,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_89: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -21249,7 +21249,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_90: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -21482,7 +21482,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_91: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -21715,7 +21715,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_92: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -21948,7 +21948,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_93: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -22181,7 +22181,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_94: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -22414,7 +22414,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_95: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -22747,7 +22747,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_96: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -23080,7 +23080,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_97: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -23413,7 +23413,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_98: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -23746,7 +23746,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_99: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -24079,7 +24079,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_100: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -24412,7 +24412,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_101: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -24745,7 +24745,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_102: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -25078,7 +25078,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_103: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -25411,7 +25411,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_104: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -25744,7 +25744,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_105: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -26077,7 +26077,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_106: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -26410,7 +26410,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_107: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -26743,7 +26743,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_108: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -27076,7 +27076,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_109: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -27409,7 +27409,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_110: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -27742,7 +27742,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_111: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -28075,7 +28075,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_112: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -28408,7 +28408,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_113: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -28741,7 +28741,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_114: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -29074,7 +29074,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_115: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -29407,7 +29407,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_116: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -29740,7 +29740,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_117: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -30073,7 +30073,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_118: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -30406,7 +30406,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_119: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -30739,7 +30739,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_120: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -31072,7 +31072,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_121: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -31405,7 +31405,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_122: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -31738,7 +31738,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_123: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -32071,7 +32071,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_124: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -32404,7 +32404,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_125: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -32737,7 +32737,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_126: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -33070,7 +33070,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_127: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -33403,7 +33403,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_128: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -33736,7 +33736,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_129: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -34069,7 +34069,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_130: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -34402,7 +34402,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_131: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -34735,7 +34735,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_132: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -35068,7 +35068,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_133: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -35401,7 +35401,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_134: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -35734,7 +35734,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_135: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -36067,7 +36067,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_136: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -36400,7 +36400,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_137: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -36733,7 +36733,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_138: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -37066,7 +37066,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_139: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -37399,7 +37399,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_140: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -37732,7 +37732,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_141: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -38065,7 +38065,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_142: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -38398,7 +38398,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_143: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -38731,7 +38731,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_144: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -39064,7 +39064,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_145: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -39397,7 +39397,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_146: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -39730,7 +39730,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_147: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -40063,7 +40063,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_148: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -40396,7 +40396,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_149: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -40729,7 +40729,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_150: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -41062,7 +41062,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_151: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -41395,7 +41395,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_152: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -41728,7 +41728,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_153: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -42061,7 +42061,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_154: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -42394,7 +42394,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_155: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -42727,7 +42727,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_156: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -43060,7 +43060,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_157: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -43393,7 +43393,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_158: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -43726,7 +43726,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_159: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -44059,7 +44059,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_160: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -44392,7 +44392,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_161: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -44725,7 +44725,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_162: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -45058,7 +45058,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_163: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -45391,7 +45391,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_164: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -45724,7 +45724,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_165: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -46057,7 +46057,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_166: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -46390,7 +46390,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_167: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -46723,7 +46723,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_168: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -47056,7 +47056,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_169: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -47389,7 +47389,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_170: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -47722,7 +47722,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_171: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -48055,7 +48055,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_172: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -48388,7 +48388,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_173: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -48721,7 +48721,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_174: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -49054,7 +49054,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_175: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -49387,7 +49387,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_176: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -49720,7 +49720,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_177: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -50053,7 +50053,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_178: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -50386,7 +50386,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_179: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -50719,7 +50719,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_180: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -51052,7 +51052,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_181: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -51385,7 +51385,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_182: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -51718,7 +51718,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_183: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -52051,7 +52051,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_184: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -52384,7 +52384,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_185: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -52717,7 +52717,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_186: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -53050,7 +53050,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_187: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -53383,7 +53383,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_188: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -53716,7 +53716,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_189: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -54049,7 +54049,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_190: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -54382,7 +54382,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_191: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -54615,7 +54615,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_192: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -54848,7 +54848,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_193: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -55081,7 +55081,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_194: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -55314,7 +55314,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_195: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -55547,7 +55547,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_196: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -55780,7 +55780,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_197: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -56013,7 +56013,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_198: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -56246,7 +56246,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_199: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -56479,7 +56479,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_200: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -56712,7 +56712,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_201: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -56945,7 +56945,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_202: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -57178,7 +57178,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_203: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -57411,7 +57411,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_204: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -57644,7 +57644,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_205: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -57877,7 +57877,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_206: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -58110,7 +58110,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_207: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -58343,7 +58343,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_208: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -58576,7 +58576,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_209: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -58809,7 +58809,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_210: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -59042,7 +59042,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_211: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -59275,7 +59275,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_212: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -59508,7 +59508,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_213: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -59741,7 +59741,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_214: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -59974,7 +59974,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_215: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -60207,7 +60207,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_216: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -60440,7 +60440,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_217: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -60673,7 +60673,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_218: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -60906,7 +60906,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_219: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -61139,7 +61139,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_220: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -61372,7 +61372,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_221: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -61605,7 +61605,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_222: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -61838,7 +61838,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_223: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -62071,7 +62071,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_224: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -62304,7 +62304,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_225: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -62537,7 +62537,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_226: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -62770,7 +62770,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_227: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -63003,7 +63003,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_228: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -63236,7 +63236,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_229: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -63469,7 +63469,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_230: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -63702,7 +63702,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_231: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -63935,7 +63935,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_232: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -64168,7 +64168,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_233: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -64401,7 +64401,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_234: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -64634,7 +64634,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_235: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -64867,7 +64867,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_236: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -65100,7 +65100,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_237: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -65333,7 +65333,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_238: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {
@@ -65566,7 +65566,7 @@ fn main(
             out_80, out_81, out_82, out_83, out_84, out_85, out_86, out_87, out_88, out_89,
             out_90, out_91, out_92, out_93, out_94, out_95, out_96, out_97, out_98, out_99
         ]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(true, false)
     };
     let levels_239: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
     for sample in 0..100 {

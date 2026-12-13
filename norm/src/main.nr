@@ -41,7 +41,7 @@ fn main(data: [Field; N]) -> pub [Field; N] {
 //             norm_arr[i] = (d_arr[i] - d_min) * inv_denom;
 //         }
 //         ssfp::SSFP_PUSH_OUTPUTS(norm_arr);
-//         ssfp::SSFP_CTX_SOLVE(false)
+//         ssfp::SSFP_CTX_SOLVE(true, false)
 //     };
 //     res
 // }
@@ -69,7 +69,7 @@ fn main(data: [Field; N]) -> pub [Field; N] {
 //             d_arr[i].check();
 //         }
 
-//         // reseting here is more optimal than adjusting all levels of d_arr when subtracting
+//         reseting here is more optimal than adjusting all levels of d_arr when subtracting
 //         let avg: SSFP = (d_arr.reduce(|a,b| a + b) * invN).reset_full();
 //         let mut var: SSFP = SSFP::default();
 //         for i in 0..N{
@@ -84,7 +84,7 @@ fn main(data: [Field; N]) -> pub [Field; N] {
 //             norm_arr[i] = (d_arr[i] - avg) * inv_var;
 //         }
 //         ssfp::SSFP_PUSH_OUTPUTS(norm_arr);
-//         ssfp::SSFP_CTX_SOLVE(false)
+//         ssfp::SSFP_CTX_SOLVE(true, false)
 //     };
 //     res
 // }
@@ -110,17 +110,17 @@ fn main(data: [Field; N]) -> pub [Field; N] {
 //         });
 
 //         let d_md: SSFP_METADATA = SSFP_METADATA::unknown();
-//         let mat: SSFP_MATRIX = SSFP_MATRIX::new_from_arr(1, N, 1, d_md, "data");
+//         let mat = SSFP_MATRIX::<1,N>::new_from_arr(1, d_md, "data");
 //         mat.check();
         
 //         let mat_min: SSFP = mat.min();
 //         let mat_max: SSFP = mat.max();
 //         let inv_denom: SSFP = (mat_max - mat_min).inv();
 
-//         let norm_mat: SSFP_MATRIX = mat.add_val(-mat_min).mult_val(inv_denom);
+//         let norm_mat = mat.add_val(-mat_min).mult_val(inv_denom);
 
 //         ssfp::SSFP_PUSH_OUTPUT(norm_mat.get_row(0));
-//         ssfp::SSFP_CTX_SOLVE(false)
+//         ssfp::SSFP_CTX_SOLVE(false, false)
 //     };
 //     res
 // }
@@ -142,19 +142,19 @@ fn zscore(data: [Field; N]) -> [Field; N]{
         let invN: SSFP = SSFP::new_from_int_const(1, N as Field).inv();
 
         let d_md: SSFP_METADATA = SSFP_METADATA::unknown();
-        let mat: SSFP_MATRIX = SSFP_MATRIX::new_from_arr(1, N, 1, d_md, "data");
+        let mat = SSFP_MATRIX::<1, N>::new_from_arr(1, d_md, "data");
         mat.check();
 
         let avg: SSFP = mat.add_all() * invN;
-        let avg_dif: SSFP_MATRIX = mat.add_val(-avg);
-        let avg_dif_sq: SSFP_MATRIX = avg_dif.mult_elemwise(avg_dif);
+        let avg_dif = mat.add_val(-avg);
+        let avg_dif_sq = avg_dif.mult_elemwise(avg_dif);
         let var: SSFP = (avg_dif_sq.add_all() * invN).sqrt();
         let inv_var: SSFP = var.inv();
 
-        let norm_mat: SSFP_MATRIX = avg_dif.mult_val(inv_var);
+        let norm_mat = avg_dif.mult_val(inv_var);
 
         ssfp::SSFP_PUSH_OUTPUT(norm_mat.get_row(0));
-        ssfp::SSFP_CTX_SOLVE(false)
+        ssfp::SSFP_CTX_SOLVE(false, false)
     };
     res
 }

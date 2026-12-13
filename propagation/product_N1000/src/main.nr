@@ -29,7 +29,7 @@ fn main(a8: [Field; 1000], b8: [Field; 1000], a16: [Field; 1000], b16: [Field; 1
         }
 
         SSFP_PUSH_OUTPUTS([acc]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     };
 
     let levels_8_r0: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
@@ -60,7 +60,7 @@ fn main(a8: [Field; 1000], b8: [Field; 1000], a16: [Field; 1000], b16: [Field; 1
         }
 
         SSFP_PUSH_OUTPUTS([acc]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     };
 
     let levels_8_r1: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
@@ -91,7 +91,7 @@ fn main(a8: [Field; 1000], b8: [Field; 1000], a16: [Field; 1000], b16: [Field; 1
         }
 
         SSFP_PUSH_OUTPUTS([acc]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     };
 
     let levels_16_r0: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };
@@ -122,7 +122,7 @@ fn main(a8: [Field; 1000], b8: [Field; 1000], a16: [Field; 1000], b16: [Field; 1
         }
 
         SSFP_PUSH_OUTPUTS([acc]);
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     };
 
     let levels_16_r1: [u32] = comptime { ssfp::SSFP_GET_OUT_LVLS_FORCE() };

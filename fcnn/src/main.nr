@@ -361,7 +361,7 @@ pub fn train_batch(
         SSFP_PUSH_OUTPUT(b2_updated);
         SSFP_PUSH_OUTPUT(b3_updated);
 
-        SSFP_CTX_SOLVE(false)
+        SSFP_CTX_SOLVE(false, false)
     };
     println(res.0);
     res
