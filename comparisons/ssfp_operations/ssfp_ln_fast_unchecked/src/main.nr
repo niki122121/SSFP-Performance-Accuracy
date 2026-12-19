@@ -1,0 +1,34 @@
+use ssfp;
+use ssfp::{SSFP, SSFP_METADATA, SSFP_CTX_SOLVE};
+use ssfp::ssfp_context::SSFP_CTX_CONFIG;
+
+global N: u32 = 100;
+
+fn main(data_1: [Field; N]) -> pub [Field; N] {
+    let res = comptime {
+        ssfp::SSFP_CTX_INIT_CUSTOM(32, 16, SSFP_CTX_CONFIG {
+            CTX_PRIORITY_MODE: 0,
+            CTX_ZERO_AWARE_COMP: false,
+            CTX_RESET_ROUND: false,
+            CTX_INV_ROUND: false,
+            CTX_INV_PRECISION_LVL: 1,
+            CTX_LAZY_ZERO_ADJUST: true,
+            CTX_LN_LAZY_BOUNDS: true
+        });
+
+        let mut ssfp_1: [SSFP; N] = [SSFP::default(); N];
+        let mut ssfp_res: [SSFP; N] = [SSFP::default(); N];
+
+        for i in 0..N {
+            ssfp_1[i] = SSFP::init(1, SSFP_METADATA::unknown(), f"data_1[{i}]");
+        }
+
+        for i in 0..N {
+            ssfp_res[i] = ssfp_1[i].ln();
+        }
+
+        ssfp::SSFP_PUSH_OUTPUTS(ssfp_res);
+        SSFP_CTX_SOLVE(true, false)
+    };
+    res
+}

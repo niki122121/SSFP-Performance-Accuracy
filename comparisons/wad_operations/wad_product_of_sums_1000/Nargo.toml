@@ -1,0 +1,7 @@
+[package]
+name = "wad"
+type = "bin"
+authors = []
+
+[dependencies]
+wad = { path = "../wad-lib" }

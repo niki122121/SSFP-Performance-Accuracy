@@ -1,0 +1,7 @@
+[package]
+name = "ssfp_inversion_precise_unchecked"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = { path = "../../../Noir-SSFP" }

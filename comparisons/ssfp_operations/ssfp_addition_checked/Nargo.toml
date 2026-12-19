@@ -1,0 +1,7 @@
+[package]
+name = "ssfp_addition_checked"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = { path = "../../../Noir-SSFP" }

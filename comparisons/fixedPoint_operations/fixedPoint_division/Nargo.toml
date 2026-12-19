@@ -1,0 +1,7 @@
+[package]
+name = "fixedPoint"
+type = "bin"
+authors = []
+
+[dependencies]
+noir_fixed_point = { path = "../noir-fixed-point" }

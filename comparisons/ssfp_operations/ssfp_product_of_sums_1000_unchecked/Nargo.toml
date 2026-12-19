@@ -1,0 +1,7 @@
+[package]
+name = "ssfp_product_of_sums_1000_unchecked"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = { path = "../../../Noir-SSFP" }

@@ -1,0 +1,7 @@
+[package]
+name = "noir_mpc"
+type = "bin"
+authors = []
+
+[dependencies]
+noir_mpc_ml = { path = "../noir-mpc-ml" }

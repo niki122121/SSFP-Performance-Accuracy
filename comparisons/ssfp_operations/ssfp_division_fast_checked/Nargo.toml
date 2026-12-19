@@ -1,0 +1,7 @@
+[package]
+name = "ssfp_division_fast_checked"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = { path = "../../../Noir-SSFP" }
