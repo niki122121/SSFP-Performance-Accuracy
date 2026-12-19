@@ -4,16 +4,22 @@ use ssfp::{SSFP_CTX_INIT_CUSTOM, SSFP_CTX_CONFIG, SSFP_CTX_SOLVE, SSFP_PUSH_OUTP
 use ssfp::ssfp_context;
 use std::{static_assert};
 
+// bit settings
 comptime global MAT_TRAIN_WB: u32 = 32;
 comptime global MAT_TRAIN_DB: u32 = 16;
-comptime global W1_PACK_WHOLE_BITS: u32 = 17; //agressive packing of W1
+comptime global W1_PACK_WHOLE_BITS: u32 = 17; //agressive packing of W1 (this might cause error due to overflow)
 
+// important params for training (and profiling)
+comptime global BATCH_SIZE: u32 = 4; // 64
+global COMPUTE_HASHES: bool = false;
+global PRINT_UPDATED_PARAMS: bool = false;
+
+// basic fcnn params
 comptime global INPUT_SIZE: u32 = 784;
 comptime global HIDDEN_SIZE_1: u32 = 64;
 comptime global HIDDEN_SIZE_2: u32 = 32;
 comptime global OUTPUT_SIZE: u32 = 10;
 comptime global OUTPUT_SIZE_BITS: u32 = 4;
-comptime global BATCH_SIZE: u32 = 4; // 64
 comptime global DZ1_BITS: u128 = 15;
 comptime global MAX_TRAINING_BATCHES: u32 = 1024;
 
@@ -467,18 +473,25 @@ fn main(
     #[allow(unused_variables)]
     let (loss, W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated)
     = train_batch(learning_rate, data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+    
 
-    // let h_og = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
-    // let h_new = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
-    let h_og = 0;
-    let h_new = 0;
 
-    println(W1_updated);
-    println(b1_updated);
-    println(W2_updated);
-    println(b2_updated);
-    println(W3_updated);
-    println(b3_updated);
+    if PRINT_UPDATED_PARAMS{
+        println(W1_updated);
+        println(b1_updated);
+        println(W2_updated);
+        println(b2_updated);
+        println(W3_updated);
+        println(b3_updated);
+    }
 
-    (learning_rate, loss, h_og, h_new)
+    if COMPUTE_HASHES{
+        let h_og: Field = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+        let h_new: Field = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
+        (learning_rate, loss, h_og, h_new)
+    }else{
+        let h_og: Field = 0;
+        let h_new: Field = 0;
+        (learning_rate, loss, h_og, h_new)
+    }
 }
