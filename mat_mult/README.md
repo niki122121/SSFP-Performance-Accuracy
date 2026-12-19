@@ -5,7 +5,7 @@ under benchmarks/ and named by batch size, mode, block size and grouping.
 
 Each project uses exactly:
 
-    ssfp = {path = "../../../Noir-SSFP"}
+    ssfp = {path = "../../../../Noir-SSFP"}
 
 The project package name is its directory name. Each Prover.toml contains
 zero-filled matrices of the dimensions specified in main.nr:

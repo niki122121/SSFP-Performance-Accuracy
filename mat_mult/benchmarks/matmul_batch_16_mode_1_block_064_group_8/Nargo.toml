@@ -4,4 +4,4 @@ type = "bin"
 authors = []
 
 [dependencies]
-ssfp = {path = "../../../Noir-SSFP"}
+ssfp = {path = "../../../../Noir-SSFP"}
