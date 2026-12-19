@@ -1,0 +1,7 @@
+[package]
+name = "matmul_batch_64_mode_2_block_064_group_4"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = {path = "../../../Noir-SSFP"}

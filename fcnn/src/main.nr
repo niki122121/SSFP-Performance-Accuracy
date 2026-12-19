@@ -9,12 +9,9 @@ comptime global MAT_TRAIN_WB: u32 = 32;
 comptime global MAT_TRAIN_DB: u32 = 16;
 comptime global W1_PACK_WHOLE_BITS: u32 = 17; //agressive packing of W1 (this might cause error due to overflow)
 
-// important params for training (and profiling)
-comptime global BATCH_SIZE: u32 = 4; // 64
-global COMPUTE_HASHES: bool = false;
-global PRINT_UPDATED_PARAMS: bool = false;
 
 // basic fcnn params
+comptime global BATCH_SIZE: u32 = 4;    // use 64 for train_ssfp_fcnn.py
 comptime global INPUT_SIZE: u32 = 784;
 comptime global HIDDEN_SIZE_1: u32 = 64;
 comptime global HIDDEN_SIZE_2: u32 = 32;
@@ -457,6 +454,39 @@ fn hash_all(
 }
 
 
+// Default main, computes hashes and only outputs 4 results
+fn main(
+    learning_rate: pub Field,
+    data_train: [[Field; INPUT_SIZE]; BATCH_SIZE],
+    labels_train: [Field; BATCH_SIZE],
+    W1_raw: [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
+    W2_raw: [[Field; HIDDEN_SIZE_2]; HIDDEN_SIZE_1],
+    W3_raw: [[Field; OUTPUT_SIZE]; HIDDEN_SIZE_2],
+    b1_raw_arr: [Field; HIDDEN_SIZE_1],
+    b2_raw_arr: [Field; HIDDEN_SIZE_2],
+    b3_raw_arr: [Field; OUTPUT_SIZE]
+) -> pub (Field, Field, Field, Field) {
+    let b1_raw: [[Field; HIDDEN_SIZE_1]; 1] = [b1_raw_arr; 1];
+    let b2_raw: [[Field; HIDDEN_SIZE_2]; 1] = [b2_raw_arr; 1];
+    let b3_raw: [[Field; OUTPUT_SIZE]; 1] = [b3_raw_arr; 1];
+
+    #[allow(unused_variables)]
+    let (loss, W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated)
+    = train_batch(learning_rate, data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+
+    let h_og: Field = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+    let h_new: Field = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
+    // let h_og: Field = 0;    
+    // let h_new: Field = 0;
+
+    (learning_rate, loss, h_og, h_new)
+}
+
+
+
+
+/*
+// Printing main, use this one for training with train_ssfp_fcnn.py
 fn main(
     learning_rate: pub Field,
     data_train: [[Field; INPUT_SIZE]; BATCH_SIZE],
@@ -476,24 +506,49 @@ fn main(
     let (loss, W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated)
     = train_batch(learning_rate, data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
     
+    println(W1_updated);
+    println(b1_updated);
+    println(W2_updated);
+    println(b2_updated);
+    println(W3_updated);
+    println(b3_updated);
 
-
-    if PRINT_UPDATED_PARAMS{
-        println(W1_updated);
-        println(b1_updated);
-        println(W2_updated);
-        println(b2_updated);
-        println(W3_updated);
-        println(b3_updated);
-    }
-
-    if COMPUTE_HASHES{
-        let h_og: Field = hash_all(W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
-        let h_new: Field = hash_all(W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated);
-        (learning_rate, loss, h_og, h_new)
-    }else{
-        let h_og: Field = 0;
-        let h_new: Field = 0;
-        (learning_rate, loss, h_og, h_new)
-    }
+    (learning_rate, loss, 0, 0)
 }
+*/
+
+
+
+
+/*
+// No hash testing main, returns all the updated params (for testing)
+fn main(
+    learning_rate: pub Field,
+    data_train: [[Field; INPUT_SIZE]; BATCH_SIZE],
+    labels_train: [Field; BATCH_SIZE],
+    W1_raw: [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
+    W2_raw: [[Field; HIDDEN_SIZE_2]; HIDDEN_SIZE_1],
+    W3_raw: [[Field; OUTPUT_SIZE]; HIDDEN_SIZE_2],
+    b1_raw_arr: [Field; HIDDEN_SIZE_1],
+    b2_raw_arr: [Field; HIDDEN_SIZE_2],
+    b3_raw_arr: [Field; OUTPUT_SIZE]
+) -> pub (
+    Field, Field, 
+    [[Field; HIDDEN_SIZE_1]; INPUT_SIZE],
+    [[Field; HIDDEN_SIZE_2]; HIDDEN_SIZE_1],
+    [[Field; OUTPUT_SIZE]; HIDDEN_SIZE_2],
+    [Field; HIDDEN_SIZE_1],
+    [Field; HIDDEN_SIZE_2],
+    [Field; OUTPUT_SIZE]
+) {
+    let b1_raw: [[Field; HIDDEN_SIZE_1]; 1] = [b1_raw_arr; 1];
+    let b2_raw: [[Field; HIDDEN_SIZE_2]; 1] = [b2_raw_arr; 1];
+    let b3_raw: [[Field; OUTPUT_SIZE]; 1] = [b3_raw_arr; 1];
+
+    #[allow(unused_variables)]
+    let (loss, W1_updated, W2_updated, W3_updated, b1_updated, b2_updated, b3_updated)
+    = train_batch(learning_rate, data_train, labels_train, W1_raw, W2_raw, W3_raw, b1_raw, b2_raw, b3_raw);
+
+    (learning_rate, loss, W1_updated, W2_updated, W3_updated, b1_updated[0], b2_updated[0], b3_updated[0])
+}
+*/
