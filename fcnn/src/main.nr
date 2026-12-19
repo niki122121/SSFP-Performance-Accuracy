@@ -1,6 +1,6 @@
 use ssfp::{SSFP, SSFP_METADATA, SSFP_MATRIX};
 use ssfp::{lvl_bits};
-use ssfp::{SSFP_CTX_INIT_CUSTOM, SSFP_CTX_CONFIG, SSFP_CTX_SOLVE, SSFP_PUSH_OUTPUT};
+use ssfp::{SSFP_CTX_INIT_CUSTOM, SSFP_CTX_CONFIG, SSFP_CTX_SOLVE, SSFP_PUSH_OUTPUT, SSFP_CTX_MAT_MULT_UPDATE};
 use ssfp::ssfp_context;
 use std::{static_assert};
 
@@ -310,6 +310,8 @@ pub fn train_batch(
             CTX_LAZY_ZERO_ADJUST: true,
             CTX_LN_LAZY_BOUNDS: false
         });
+
+        SSFP_CTX_MAT_MULT_UPDATE(2, 64, 8);
 
         INV_256 = SSFP::new_from_const(1, ((1u128 << (MAT_TRAIN_DB as u128)) / 256u128) as Field);
         LEARNING_RATE = SSFP::init(1, SSFP_METADATA::default(), "learning_rate");
