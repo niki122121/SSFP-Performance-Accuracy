@@ -14,7 +14,7 @@ projects = sorted(p for p in (ROOT / "benchmarks").glob("matmul_*")
 
 if not projects:
     raise SystemExit("No Nargo projects found in benchmarks/")
-if not (ROOT.parent / "Noir-SSFP" / "Nargo.toml").is_file():
+if not (ROOT.parent.parent / "Noir-SSFP" / "Nargo.toml").is_file():
     raise SystemExit("Place Noir-SSFP next to the ssfp_matmul_projects folder.")
 for command in ("/usr/bin/time", "nargo", "bb"):
     if not shutil.which(command):
