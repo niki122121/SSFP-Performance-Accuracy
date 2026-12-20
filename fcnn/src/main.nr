@@ -308,7 +308,7 @@ pub fn train_batch(
             CTX_LN_LAZY_BOUNDS: false
         });
 
-        SSFP_CTX_MAT_MULT_UPDATE(2, 64, 8);
+        SSFP_CTX_MAT_MULT_UPDATE(2, 8, 8);
 
         INV_256 = SSFP::new_from_const(1, ((1u128 << (MAT_TRAIN_DB as u128)) / 256u128) as Field);
         LEARNING_RATE = SSFP::init(1, SSFP_METADATA::default(), "learning_rate");
