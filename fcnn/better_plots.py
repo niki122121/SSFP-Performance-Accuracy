@@ -103,7 +103,6 @@ def main():
     )
 
     ax.set(
-        title="Training loss: NumPy vs SSFP",
         xlabel="Training step",
         ylabel="Cross-entropy loss",
     )
@@ -139,7 +138,6 @@ def main():
     )
 
     ax.set(
-        title="Absolute difference in training loss",
         xlabel="Training step",
         ylabel="Absolute difference",
     )
@@ -189,7 +187,6 @@ def main():
     )
 
     ax.set(
-        title="NumPy training vs test loss",
         xlabel="Training step",
         ylabel="Cross-entropy loss",
     )
@@ -217,7 +214,6 @@ def main():
     )
 
     ax.set(
-        title="NumPy inference on SSFP-trained FCNN",
         xlabel="Training step",
         ylabel="Accuracy",
         ylim=(0, 1),
