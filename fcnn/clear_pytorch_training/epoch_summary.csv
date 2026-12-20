@@ -1,0 +1,4 @@
+epoch,mean_torch_loss_pre,final_test_accuracy,peak_test_accuracy,final_test_precision_macro,final_test_recall_macro,final_test_f1_macro
+1,0.6507819,0.888437,0.904375,0.896678,0.888437,0.888544
+2,0.3158002,0.91875,0.923125,0.919826,0.91875,0.918803
+3,0.2660554,0.92125,0.925625,0.921638,0.92125,0.921006
