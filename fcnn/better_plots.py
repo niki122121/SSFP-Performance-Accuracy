@@ -7,8 +7,14 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
+
 # Set this to the directory that contains metrics.csv.
 METRICS_DIR = Path("./experiment_d16_3epochs_v2")
+
+# Training configuration
+NUM_EPOCHS = 3
+STEPS_PER_EPOCH = 200
+TOTAL_STEPS = NUM_EPOCHS * STEPS_PER_EPOCH
 
 
 # Global plotting configuration
@@ -25,7 +31,7 @@ plt.rcParams.update({
     "legend.fontsize": 16,
 
     # Spacing
-    "axes.titlepad": 14,
+    "axes.titlepad": 38,
     "axes.labelpad": 10,
 
     # Axis appearance
@@ -38,6 +44,7 @@ plt.rcParams.update({
     # Lines and grid
     "lines.linewidth": 2.0,
     "axes.grid": True,
+    "axes.axisbelow": True,
     "grid.alpha": 0.25,
 
     # Legend
@@ -47,6 +54,56 @@ plt.rcParams.update({
     # Export
     "savefig.dpi": 300,
 })
+
+
+def add_epoch_markers(ax):
+    """Add epoch shading, vertical separators and labels."""
+
+    # Alternating background shading
+    for epoch in range(NUM_EPOCHS):
+        start = epoch * STEPS_PER_EPOCH
+        end = (epoch + 1) * STEPS_PER_EPOCH
+
+        if epoch % 2 == 1:
+            ax.axvspan(
+                start, end,
+                color="black",
+                alpha=0.045,
+                linewidth=0,
+                zorder=0,
+            )
+
+    # Vertical epoch boundaries
+    for epoch in range(1, NUM_EPOCHS):
+        boundary = epoch * STEPS_PER_EPOCH
+
+        ax.axvline(
+            x=boundary,
+            color="gray",
+            linestyle="--",
+            linewidth=1.5,
+            alpha=0.75,
+            zorder=1,
+        )
+
+    # Epoch labels above the plotting area
+    for epoch in range(NUM_EPOCHS):
+        center = (epoch + 0.5) * STEPS_PER_EPOCH
+
+        ax.text(
+            center, 1.02,
+            f"Epoch {epoch + 1}",
+            transform=ax.get_xaxis_transform(),
+            ha="center",
+            va="bottom",
+            fontsize=15,
+            color="dimgray",
+            clip_on=False,
+        )
+
+    # Consistent horizontal limits and ticks
+    ax.set_xlim(0, TOTAL_STEPS)
+    ax.set_xticks(np.arange(0, TOTAL_STEPS + 1, 100))
 
 
 def main():
@@ -79,7 +136,10 @@ def main():
     test_acc = np.array([float(row["test_accuracy"]) for row in rows])
 
 
+    # ============================================================
     # Figure 1: Training loss comparison
+    # ============================================================
+
     fig, ax = plt.subplots()
 
     ax.plot(
@@ -107,6 +167,8 @@ def main():
         ylabel="Cross-entropy loss",
     )
 
+    add_epoch_markers(ax)
+
     ax.legend()
 
     output1 = METRICS_DIR / "training_loss_comparison.png"
@@ -114,7 +176,10 @@ def main():
     plt.close(fig)
 
 
+    # ============================================================
     # Figure 2: Absolute difference in training loss
+    # ============================================================
+
     fig, ax = plt.subplots()
 
     abs_diff = np.abs(ssfp_pre - numpy_pre)
@@ -149,6 +214,8 @@ def main():
         useMathText=True,
     )
 
+    add_epoch_markers(ax)
+
     # Maximum and mean absolute differences
     ax.text(
         0.97, 0.96,
@@ -173,23 +240,30 @@ def main():
     plt.close(fig)
 
 
+    # ============================================================
     # Figure 3: Training vs test loss
+    # ============================================================
+
     fig, ax = plt.subplots()
 
     ax.plot(
         steps, numpy_post,
         label="Train loss (post-update)",
+        zorder=3,
     )
 
     ax.plot(
         steps, val_loss,
         label="Test loss (post-update)",
+        zorder=3,
     )
 
     ax.set(
         xlabel="Training step",
         ylabel="Cross-entropy loss",
     )
+
+    add_epoch_markers(ax)
 
     ax.legend()
 
@@ -198,19 +272,24 @@ def main():
     plt.close(fig)
 
 
+    # ============================================================
     # Figure 4: Training vs test accuracy
+    # ============================================================
+
     fig, ax = plt.subplots()
 
     ax.plot(
         steps, train_acc,
         label="Train accuracy",
         color="tab:blue",
+        zorder=3,
     )
 
     ax.plot(
         steps, test_acc,
         label="Test accuracy",
         color="tab:orange",
+        zorder=3,
     )
 
     ax.set(
@@ -218,6 +297,8 @@ def main():
         ylabel="Accuracy",
         ylim=(0, 1),
     )
+
+    add_epoch_markers(ax)
 
     ax.legend()
 
