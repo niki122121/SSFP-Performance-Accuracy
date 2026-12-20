@@ -3,10 +3,6 @@
 16 independent Noir projects: min-max and z-score normalization, each with
 raw SSFP arrays and SSFP_MATRIX, for N = 10, 100, 1000, 10000.
 
-The source is taken from the supplied implementations; only the selected
-function/imports and N differ. Both variants retain their explicit input
-checks, context configuration, and original SSFP_CTX_SOLVE arguments.
-
 ## Directory structure
 
 The dependency is set to the most recently requested path:
@@ -18,8 +14,8 @@ For example:
     workspace/
       Noir-SSFP/
         Nargo.toml
-      experiments/
-        ssfp_normalization_benchmarks/
+      SSFP-Performance-Accuracy/
+        norm/
           benchmark_normalization.py
           benchmarks/
             min_max_array_10/
@@ -41,9 +37,6 @@ compilation-only benchmark.
     cd ssfp_normalization_benchmarks
     python3 benchmark_normalization.py
 
-Or in the background:
-
-    nohup python3 -u benchmark_normalization.py > benchmark.log 2>&1 &
 
 Requirements: Python 3.11+ (standard library only), nargo, bb, GNU time.
 
