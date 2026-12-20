@@ -1,0 +1,7 @@
+[package]
+name = "min_max_array_1000"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = {path = "../../../../Noir-SSFP"}

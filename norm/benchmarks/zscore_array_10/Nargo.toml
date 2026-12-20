@@ -1,0 +1,7 @@
+[package]
+name = "zscore_array_10"
+type = "bin"
+authors = []
+
+[dependencies]
+ssfp = {path = "../../../../Noir-SSFP"}
