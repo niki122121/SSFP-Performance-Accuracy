@@ -6,6 +6,10 @@ with `src/main.nr`, `Nargo.toml`, and `Prover.toml`. The only Python file,
 and writes CSVs. It never writes, regenerates or rewrites any Noir source,
 manifest or input file. Edit a project's files directly if needed.
 
+## Tables reported in the paper
+
+The benchmark tables reported in the original paper are collected in the file `Noir_SSFP_Tables`. The sections below document the benchmark projects, measurement procedure, and output files used to reproduce the results.
+
 ## Setup
 
 All SSFP manifests already use `ssfp = { path = "../../../Noir-SSFP" }`.
