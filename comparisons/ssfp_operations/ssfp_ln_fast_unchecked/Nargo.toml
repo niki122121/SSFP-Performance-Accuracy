@@ -1,7 +1,0 @@
-[package]
-name = "ssfp_ln_fast_unchecked"
-type = "bin"
-authors = []
-
-[dependencies]
-ssfp = { path = "../../../Noir-SSFP" }

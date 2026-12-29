@@ -18,8 +18,7 @@ fn min_max(data: [Field; N]) -> [Field; N]{
             CTX_RESET_ROUND: false,
             CTX_INV_ROUND: false,
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         });
 
         let d_md: SSFP_METADATA = SSFP_METADATA::unknown();

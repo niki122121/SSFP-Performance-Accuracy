@@ -13,8 +13,7 @@ fn main(a8: [Field; 100], b8: [Field; 100], a16: [Field; 100], b16: [Field; 100]
             CTX_RESET_ROUND: false,
             CTX_INV_ROUND: false,
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         };
         SSFP_CTX_INIT_CUSTOM(32, 8, conf);
 
@@ -44,8 +43,7 @@ fn main(a8: [Field; 100], b8: [Field; 100], a16: [Field; 100], b16: [Field; 100]
             CTX_RESET_ROUND: true,
             CTX_INV_ROUND: true,
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         };
         SSFP_CTX_INIT_CUSTOM(32, 8, conf);
 
@@ -75,8 +73,7 @@ fn main(a8: [Field; 100], b8: [Field; 100], a16: [Field; 100], b16: [Field; 100]
             CTX_RESET_ROUND: false,
             CTX_INV_ROUND: false,
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         };
         SSFP_CTX_INIT_CUSTOM(32, 16, conf);
 
@@ -106,8 +103,7 @@ fn main(a8: [Field; 100], b8: [Field; 100], a16: [Field; 100], b16: [Field; 100]
             CTX_RESET_ROUND: true,
             CTX_INV_ROUND: true,
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         };
         SSFP_CTX_INIT_CUSTOM(32, 16, conf);
 

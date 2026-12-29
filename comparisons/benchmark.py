@@ -31,7 +31,7 @@ OPERATIONS = ('addition', 'subtraction', 'multiplication', 'inversion',
               'absolute', 'square_root', 'exp', 'ln',
               'sum_of_products', 'product_of_sums')
 COMPOSITE = ('sum_of_products', 'product_of_sums')
-MODES = ('inversion', 'division', 'ln')
+MODES = ('inversion', 'division')
 STAGES = ('compile', 'info', 'gates', 'execute', 'vk_gen', 'prove', 'verify')
 SCHEME = 'ultra_honk'
 TIME = '/usr/bin/time'

@@ -12,7 +12,7 @@ The benchmark tables reported in the original paper are collected in the file `N
 
 ## Setup
 
-All SSFP manifests already use `ssfp = { path = "../../../Noir-SSFP" }`.
+All SSFP manifests already use `ssfp = { path = "../../../../Noir-SSFP" }`.
 For an existing SSFP checkout elsewhere, a symlink named Noir-SSFP beside the
 script is sufficient. No generator or setup script is required. Each benchmark
 may be executed directly, for example:
@@ -104,7 +104,6 @@ For only inversion, division and natural logarithm, both configurations are gene
 | CTX_LAZY_ZERO_ADJUST | true | false |
 | CTX_RESET_ROUND | false | true |
 | CTX_INV_ROUND | false | true |
-| CTX_LN_LAZY_BOUNDS | true | false |
 
 All other standard SSFP cases are labeled `default` and use the exact fast
 configuration (no duplicate precise cases). The fast/precise mode changes all four

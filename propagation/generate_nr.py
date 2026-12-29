@@ -26,8 +26,7 @@ def context(workload, n, d, rounding):
             CTX_RESET_ROUND: {flag},
             CTX_INV_ROUND: {flag},
             CTX_INV_PRECISION_LVL: 2,
-            CTX_LAZY_ZERO_ADJUST: false,
-            CTX_LN_LAZY_BOUNDS: false,
+            CTX_LAZY_ZERO_ADJUST: false
         }};
         SSFP_CTX_INIT_CUSTOM(32, {d}, conf);
 

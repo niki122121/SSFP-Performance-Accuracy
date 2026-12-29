@@ -12,8 +12,7 @@ fn main(data_1: [Field; N], data_2: [Field; N]) -> pub [bool; N] {
             CTX_RESET_ROUND: false,
             CTX_INV_ROUND: false,
             CTX_INV_PRECISION_LVL: 1,
-            CTX_LAZY_ZERO_ADJUST: true,
-            CTX_LN_LAZY_BOUNDS: true
+            CTX_LAZY_ZERO_ADJUST: true
         });
 
         let mut ssfp_1: [SSFP; N] = [SSFP::default(); N];
